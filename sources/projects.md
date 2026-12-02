@@ -119,3 +119,8 @@
 
 - **vLLM Inkling 2 Mini**：官方博客 2026-11-20，循环MoE、多遍KV cache、DSpark speculative decoding；vLLM Apache-2.0，模型许可另核。
 - **VisionClaw Agent R137.3+sec2**：仓库约2026-11-21更新，多Agent/MCP/沙箱快照；统一许可证未确认。
+
+## 2026-12-02 增量记录
+
+- **DR-Tulu2-4B / DR-Anything**：2026-12-01 发布；4B 深度研究 Agent、模拟搜索环境、训练数据与代码；模型/数据/代码许可证需分别核验，复现需本地文档集合和 RL 训练资源。 [官方文章](https://huggingface.co/blog/allenai/dr-tulu2)
+- **Olmicro**：2026-11-30 发布；275M–2.7B 五个混合架构 base model、1707 checkpoints、训练数据与代码，64K 上下文；代码与权重许可证需分别核验。 [官方文章](https://huggingface.co/blog/allenai/olmicro)
