@@ -124,3 +124,9 @@
 
 - **DR-Tulu2-4B / DR-Anything**：2026-12-01 发布；4B 深度研究 Agent、模拟搜索环境、训练数据与代码；模型/数据/代码许可证需分别核验，复现需本地文档集合和 RL 训练资源。 [官方文章](https://huggingface.co/blog/allenai/dr-tulu2)
 - **Olmicro**：2026-11-30 发布；275M–2.7B 五个混合架构 base model、1707 checkpoints、训练数据与代码，64K 上下文；代码与权重许可证需分别核验。 [官方文章](https://huggingface.co/blog/allenai/olmicro)
+
+## 2026-12-03 增量记录
+
+- **MolmoWeb 2**：Hugging Face 2026-12-02 公告，视觉网页 Agent 与强化学习；权重/数据/代码许可证需逐项核验。[官方文章](https://huggingface.co/blog/molmoweb-2)
+- **EngineTailor**：arXiv:2611.37129 配套代码仓库，目标化最小完整推理引擎；commit、许可证和复现工件待核。[GitHub](https://github.com/qhy991/EngineTailor)
+
