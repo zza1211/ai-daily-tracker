@@ -130,3 +130,5 @@
 - **MolmoWeb 2**：Hugging Face 2026-12-02 公告，视觉网页 Agent 与强化学习；权重/数据/代码许可证需逐项核验。[官方文章](https://huggingface.co/blog/molmoweb-2)
 - **EngineTailor**：arXiv:2611.37129 配套代码仓库，目标化最小完整推理引擎；commit、许可证和复现工件待核。[GitHub](https://github.com/qhy991/EngineTailor)
 
+
+- 2026-12-04：观察 allenai/miles-olmo-core，GitHub 组织页显示 2026-12-03 更新，Apache-2.0；本轮未核到具体 release 变更，待后续核对。
