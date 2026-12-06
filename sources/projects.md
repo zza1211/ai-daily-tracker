@@ -132,3 +132,8 @@
 
 
 - 2026-12-04：观察 allenai/miles-olmo-core，GitHub 组织页显示 2026-12-03 更新，Apache-2.0；本轮未核到具体 release 变更，待后续核对。
+
+## 2026-12-06 近期补充
+
+- **Qwen4-35B-A3B**：2026-12-04，Apache-2.0，多模态 MoE、1M 上下文；[官方文章](https://huggingface.co/blog/qwen4)。
+- **Ash-Droid / Ash-Libero**：2026-12-04，端侧 VLA 压缩模型；模型/代码/数据许可待逐项核对；[官方文章](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)。
