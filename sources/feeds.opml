@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AI 每日追踪来源</title>
+    <dateCreated>2026-12-07T00:00:00Z</dateCreated>
+    <ownerName>AI 每日进展追踪</ownerName>
+  </head>
+  <body>
+    <outline text="官方与技术博客">
+      <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news/" />
+      <outline type="rss" text="Google AI" title="Google AI" xmlUrl="https://blog.google/technology/ai/rss/" htmlUrl="https://blog.google/technology/ai/" />
+      <outline type="rss" text="NVIDIA Technical Blog" title="NVIDIA Technical Blog" xmlUrl="https://developer.nvidia.com/blog/feed/" htmlUrl="https://developer.nvidia.com/blog/" />
+      <outline type="rss" text="Microsoft Research" title="Microsoft Research" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://www.microsoft.com/en-us/research/blog/" />
+    </outline>
+    <outline text="中文资讯">
+      <outline type="rss" text="InfoQ 中文" title="InfoQ 中文" xmlUrl="https://www.infoq.cn/feed" htmlUrl="https://www.infoq.cn/" />
+      <outline type="rss" text="量子位" title="量子位" xmlUrl="https://www.qbitai.com/feed" htmlUrl="https://www.qbitai.com/" />
+    </outline>
+    <outline text="英文资讯与社区">
+      <outline type="rss" text="TechCrunch AI" title="TechCrunch AI" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" htmlUrl="https://techcrunch.com/category/artificial-intelligence/" />
+      <outline type="rss" text="Simon Willison" title="Simon Willison" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+      <outline type="rss" text="LessWrong" title="LessWrong" xmlUrl="https://www.lesswrong.com/feed.xml" htmlUrl="https://www.lesswrong.com/" />
+      <outline type="rss" text="AI Alignment Forum" title="AI Alignment Forum" xmlUrl="https://www.alignmentforum.org/feed.xml" htmlUrl="https://www.alignmentforum.org/" />
+    </outline>
+    <outline text="重点开源项目 Release">
+      <outline type="rss" text="vLLM" title="vLLM" xmlUrl="https://github.com/vllm-project/vllm/releases.atom" htmlUrl="https://github.com/vllm-project/vllm" />
+      <outline type="rss" text="SGLang" title="SGLang" xmlUrl="https://github.com/sgl-project/sglang/releases.atom" htmlUrl="https://github.com/sgl-project/sglang" />
+      <outline type="rss" text="llama.cpp" title="llama.cpp" xmlUrl="https://github.com/ggml-org/llama.cpp/releases.atom" htmlUrl="https://github.com/ggml-org/llama.cpp" />
+      <outline type="rss" text="OpenHands" title="OpenHands" xmlUrl="https://github.com/All-Hands-AI/OpenHands/releases.atom" htmlUrl="https://github.com/All-Hands-AI/OpenHands" />
+      <outline type="rss" text="LangGraph" title="LangGraph" xmlUrl="https://github.com/langchain-ai/langgraph/releases.atom" htmlUrl="https://github.com/langchain-ai/langgraph" />
+      <outline type="rss" text="Microsoft Agent Framework" title="Microsoft Agent Framework" xmlUrl="https://github.com/microsoft/agent-framework/releases.atom" htmlUrl="https://github.com/microsoft/agent-framework" />
+    </outline>
+  </body>
+</opml>

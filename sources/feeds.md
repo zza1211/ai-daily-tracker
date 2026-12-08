@@ -2,6 +2,15 @@
 
 > 覆盖：训练、后训练、推理、Agent、记忆、RSI（recursive self-improvement，递归自我改进）、持续学习、自进化系统与自动化 AI 研究。入口核查日期：2026-11-17；动态页面、登录墙或失效入口应记录并寻找替代，不能算作已读。
 
+## last30days 免费来源接入
+
+- RSS/Atom 订阅包见 [`feeds.opml`](feeds.opml)，当前包含 16 个已验证过的官方、中文资讯、英文社区和重点项目 Release 入口。
+- 使用 [`scripts/refresh_sources.ps1`](../scripts/refresh_sources.ps1) 同步订阅，并运行 Reddit、Hacker News、Juejin、V2EX、Digg、arXiv、Techmeme 和 News RSS 的免费检索。
+- Juejin 和 V2EX 通过 `INCLUDE_SOURCES=juejin,v2ex` 开启。两者都是免费公共接口，不需要 API Key。
+- News RSS 使用 Google News、Bing News 和本地 OPML 订阅。上游超时或 XML 被拒绝时，运行记录保留失败原因，日报按部分覆盖处理。
+- RSS 请求统一使用浏览器 UA 与 `Accept-Language: zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7`。刷新脚本同时为 `.qbitai.com`、`.infoq.cn`、`.v2ex.com`、`.zhihu.com`、`.jiqizhixin.com` 和 `.linux.do` 合并 `NO_PROXY`/`no_proxy`，国内站优先直连。
+- 脚本设置 `FROM_BROWSER=off`，不会读取 X 或 Reddit 浏览器 Cookie。运行状态与原始候选保存在用户本地缓存，不写入仓库。
+
 ## 一、新闻与官方公告
 
 每日同时查看官方源、中文资讯、英文资讯和社区，不能只看少数框架的 release。
