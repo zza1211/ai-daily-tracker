@@ -142,3 +142,6 @@
 
 - **llama.cpp b13032**：提交 845648f，2026-12-06；Hexagon 混合量化 fused MUL_MAT_NX 支持；MIT，模型权重许可另计。[release](https://github.com/ggml-org/llama.cpp/releases/tag/b13032)
 - **Microsoft/FreeHand**：论文配套 harness 代码，2026-12-01；许可证需以仓库 LICENSE 核对。[仓库](https://github.com/microsoft/FreeHand)
+## 2026-12-13 近期补充
+
+- [llama.cpp b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171)，88405c1，12月11日：Vulkan LIGHTNING_INDEXER无fp16设备支持与内存/布局修正；代码MIT，模型另核。复现条件见[日报](../daily/2026-12-13.md)。
