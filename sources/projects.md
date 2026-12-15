@@ -145,3 +145,7 @@
 ## 2026-12-13 近期补充
 
 - [llama.cpp b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171)，88405c1，12月11日：Vulkan LIGHTNING_INDEXER无fp16设备支持与内存/布局修正；代码MIT，模型另核。复现条件见[日报](../daily/2026-12-13.md)。
+
+## 2026-12-15 首次收录
+
+- [llama.cpp b13269](https://github.com/ggml-org/llama.cpp/releases/tag/b13269)，467be7e，12月14日：无MMA的NVIDIA设备SIMT implicit GEMM卷积路径。当前LICENSE为MIT，固定提交许可读取失败；权重另核。复现条件见[日报](../daily/2026-12-15.md)。
