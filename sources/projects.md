@@ -149,3 +149,13 @@
 ## 2026-12-15 首次收录
 
 - [llama.cpp b13269](https://github.com/ggml-org/llama.cpp/releases/tag/b13269)，467be7e，12月14日：无MMA的NVIDIA设备SIMT implicit GEMM卷积路径。当前LICENSE为MIT，固定提交许可读取失败；权重另核。复现条件见[日报](../daily/2026-12-15.md)。
+
+## 2026-12-16 新增/近期更新
+
+- [llama.cpp b13358](https://github.com/ggml-org/llama.cpp/releases/tag/b13358)，`08c00f2becc85024ef5cb4d705e402bf9a65b0a0`，12月16日07:19（北京）：mtmd 先把 F32 K/V 转 F16 再 permute；AMD Strix Halo 上7个VLM的TTFT中位数降0.17%–4.14%；MIT。同日 b13357（`4530d1c…`）为 CUDA MoE tile 排序。
+- [Unsloth v0.1.935-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta)，`d199f17f0726e43e6d13a9ca5d0a3f5a09fa619c`，12月15日20:08（北京）：DeepSeek-V4.1-Flash-1214 GGUF 本地推理与自动 MoE+Engram offload；Apache-2.0；底层模型许可另核。
+- [Grad v0.5.0](https://github.com/Gradiated/grad/releases/tag/v0.5.0)，`ba6c0e504679507a9e592dc9d3e0c2694b9a3aab`，12月16日06:12（北京）：开源后训练栈，本地训练、Rust CLI/server、Metal/CUDA/ROCm；MIT；Beta。
+- [langgraph-checkpoint 4.4.0](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0)，`c129de8fb64a6020ee5b52fd30d308a433089e1e`，12月15日06:29（北京；72小时补充）：transcript 追加式存储接口与 TranscriptChannel（Beta，未接入 Pregel）；MIT。
+- [OpenAI Agents SDK v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7)，`cd4bbb420976627d2b9a59a1a35636b148581493`，12月15日02:53（北京；72小时补充）：Code Mode stored Responses、Temporal 适配器、审批与 MCP 校验收紧；MIT。
+
+版本、复现条件与许可边界见[12月16日日报](../daily/2026-12-16.md)。
