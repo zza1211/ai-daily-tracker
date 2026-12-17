@@ -159,3 +159,13 @@
 - [OpenAI Agents SDK v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7)，`cd4bbb420976627d2b9a59a1a35636b148581493`，12月15日02:53（北京；72小时补充）：Code Mode stored Responses、Temporal 适配器、审批与 MCP 校验收紧；MIT。
 
 版本、复现条件与许可边界见[12月16日日报](../daily/2026-12-16.md)。
+
+## 2026-12-17 新增/近期更新
+
+- [llama.cpp v1.2.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0)，`7b923e60af99239b876f33c192b736623ab573cf`，12月16日18:52（北京），24h 新增：MoE 缓存/直接 I/O 优化、llama-server service mode、Llama Chat 内置 MCP 等；MIT。
+- [tokenizers v1.0.0](https://github.com/huggingface/tokenizers/releases/tag/v1.0.0)，`e052d36970e84c51e8e7763688c0ef089f849b52`，12月16日00:32（北京），72h 近期补充：重写热点路径，官方称最高比 0.23 快 50×、99.99% 编码 token id 相同；Apache-2.0。
+- [Graphiti v1.0.0](https://github.com/getzep/graphiti/releases/tag/v1.0.0)，`7a8efd5b27a24be9f9e9201568b7d3a09a67a6bf`，12月17日05:49（北京），24h 新增：稳定 API/semver、group_id 与检索接口等破坏性迁移、类型层级与记录更新；Apache-2.0。
+- [FlashInfer v0.7.8](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8)，`00fe7abc3b326a3b68a71806ab5769f424490f61`，12月17日03:04（北京），24h 新增：Rubin 稀疏注意力与 NVFP4 MoE、DeCo-Attention、Blackwell/Hopper 内核；Apache-2.0。
+- [Axolotl v0.22.0](https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0)，`e7207a8ebb77e0652eee29ed2cc65bc7be14f22d`，12月14日18:43（北京），72h 近期补充：async GRPO 改用 TRL AsyncGRPOTrainer、Mistral Large 4/Qwen4 微调、OPTMoe 与 Intel XPU；Apache-2.0。
+
+版本、复现条件与许可边界见[12月17日日报](../daily/2026-12-17.md)。

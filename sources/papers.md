@@ -268,3 +268,14 @@
 - [JiT-World](https://arxiv.org/abs/2612.22951)，v1 2026-12-14；近7天精选：编码 Agent 与流式视频世界模型。
 
 作者、方法/结果阅读范围、代码与许可缺口见[12月16日日报](../daily/2026-12-16.md)。
+
+## 2026-12-17 首次收录
+
+- [NavRSI](https://arxiv.org/abs/2612.25663)，v1 2026-12-16 00:13 UTC；24小时日期候选：固定权重、匹配 token 预算的多目标 harness 搜索（4 基准×5 骨干）；代码链接 404，项目页可读，许可证待核。
+- [My Mom Is Not Your Mom](https://arxiv.org/abs/2612.25673)，v1 2026-12-16 00:20 UTC；24小时日期候选：Graphiti/Cognee/Mem0 的说话人相对指代误合并评测；代码 Apache-2.0、生成数据 CC BY 4.0。
+- [Internalizing the Unspoken / SOFT](https://arxiv.org/abs/2612.25816)，v1 2026-12-16 03:18 UTC；24小时新提交：语音语言模型的测试时会话 fast weights 自蒸馏；代码库无顶层 LICENSE，权重未发布。
+- [DiME](https://arxiv.org/abs/2612.24873)，v1 2026-12-15 16:54 UTC；近7天首次收录：固定模型+可审阅记忆的生物医学持续改进；代码待最终版发布。
+- [HWM-0](https://arxiv.org/abs/2612.24933)，v1 2026-12-15 17:26 UTC；近7天首次收录：约10万小时数据的统一机器人世界模型；仓库与 HF 模型卡未见许可证。
+- [Waiting for Gödel](https://arxiv.org/abs/2612.06167)，v1 2026-12-03 17:55 UTC；30天 RSI 专题补读：分离 editor 与 target，检验是否「更会改」；未找到独立代码仓库。
+
+作者、方法/结果阅读范围、代码与许可缺口见[12月17日日报](../daily/2026-12-17.md)。
