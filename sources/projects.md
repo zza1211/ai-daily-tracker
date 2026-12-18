@@ -169,3 +169,11 @@
 - [Axolotl v0.22.0](https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0)，`e7207a8ebb77e0652eee29ed2cc65bc7be14f22d`，12月14日18:43（北京），72h 近期补充：async GRPO 改用 TRL AsyncGRPOTrainer、Mistral Large 4/Qwen4 微调、OPTMoe 与 Intel XPU；Apache-2.0。
 
 版本、复现条件与许可边界见[12月17日日报](../daily/2026-12-17.md)。
+
+## 2026-12-18 新增
+
+- [Unsloth v0.1.936-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta)，`cc16f356560fcfd1806fe5da3118bec0f965f370`，12月17日20:46（北京），24h：Train页直接GRPO、LoRA+/PiSSA、Qwen4本地速度/上下文优化；Apache-2.0，权重另核。
+- [HF Oppi v0.1.0](https://github.com/huggingface/oppi/tree/a0b6218741197373a83c87981de69a843e88bc2b)，tag代码实际提交11月30日、12月18日00:27（北京）随HF博客公布，24h按公告计：约400行Pi插件改四个工具和系统提示，在用于设计它的leaderboard上+3.2点；未见LICENSE，非权重训练。
+- [Cognee v1.6.16](https://github.com/topoteretes/cognee/releases/tag/v1.6.16)，`29f88df74bc13b1bae891480db965d6ee9cbdb5e`，12月18日07:23（北京），24h：MCP登录/账户设置与数据集UUID归属校验、日志脱敏、迁移修复等；Apache-2.0。
+
+版本、复现条件与许可边界见[12月18日日报](../daily/2026-12-18.md)。

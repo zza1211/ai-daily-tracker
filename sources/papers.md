@@ -279,3 +279,14 @@
 - [Waiting for Gödel](https://arxiv.org/abs/2612.06167)，v1 2026-12-03 17:55 UTC；30天 RSI 专题补读：分离 editor 与 target，检验是否「更会改」；未找到独立代码仓库。
 
 作者、方法/结果阅读范围、代码与许可缺口见[12月17日日报](../daily/2026-12-17.md)。
+
+## 2026-12-18 首次收录
+
+- [Reckless Self-Improvement](https://arxiv.org/abs/2612.27214)，v1 2026-12-16 18:58 UTC；近7天首次收录：24个模型、AI竞速风险偏好与组织隐瞒/共谋、继任安全侵蚀；代码数据入口本轮 TLS 失败。不是已观测到的递归升级。
+- [Can Weight-Space Programming Replace GRPO](https://arxiv.org/abs/2612.25872)，v1 2026-12-16 04:28 UTC；近7天首次收录：5小模型×4基准的WSP/GRPO对齐比较，格式—内容拆分显示WSP主要修输出格式；代码 MIT。
+- [TOSS](https://arxiv.org/abs/2612.25962)，v1 2026-12-16 06:03 UTC；近7天首次收录：无标签多模态持续任务流的测试时自蒸馏，更新模型权重；仓库仅占位，代码/许可证未发布。
+- [Fast Weight External Memory](https://arxiv.org/abs/2612.27029)，v1 2026-12-16 17:37 UTC；近7天首次收录：冻结Qwen3.5-4B窗口，前向写外部fast-weight记忆、无测试时梯度；仓库仅README/LICENSE，代码/权重未交付。
+- [EtherWM](https://arxiv.org/abs/2612.26939)，v1 2026-12-16 16:49 UTC；近7天首次收录：冻结33B视频骨干、运动塔与双时域记忆的分钟级机器人世界模型；项目页代码/权重/数据均TODO。
+- [EgoDIA](https://arxiv.org/abs/2612.27759)，v1 2026-12-17 02:11 UTC；24小时新提交：503小时第一视角录像、2,340条人工核验查询的“诊断式拒答”评测；未见公开代码/数据。
+
+作者、方法/结果、代码与许可边界见[12月18日日报](../daily/2026-12-18.md)。
