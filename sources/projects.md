@@ -177,3 +177,12 @@
 - [Cognee v1.6.16](https://github.com/topoteretes/cognee/releases/tag/v1.6.16)，`29f88df74bc13b1bae891480db965d6ee9cbdb5e`，12月18日07:23（北京），24h：MCP登录/账户设置与数据集UUID归属校验、日志脱敏、迁移修复等；Apache-2.0。
 
 版本、复现条件与许可边界见[12月18日日报](../daily/2026-12-18.md)。
+
+## 2026-12-19 新增
+
+- [Microsoft Agent Framework Python 1.29.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0)，`cfb601ed0db8b41c6834a85b1d7062af8f28d528`，12月18日23:29（北京），24h：AgentLoopMiddleware 的 token／成本／时间预算与停止信号、MCP 遥测身份、流式／压缩与计数修复；MIT，模型另核。
+- [OpenAI Agents SDK v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)，`bc66eb31a815c818e1b5c22a712114dfd0e725a2`，12月19日01:09（北京），24h：typed A2A client、本地 MCP 逐调用审批与过期会话续期、VoicePipeline 默认迁移到 gpt-realtime-2.1-mini；MIT，模型另核。
+- [OpenClaw 2026.12.18-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1)，`43a8fc9cfa13087bd444325db8513971c0a969b4`，Release 12月18日15:57（北京；tag 提交为08:55，早于窗口），24h按公告计：Knowledge 批量导入历史记忆、访客工具按会话授权、自动化改进建议；beta 预发布，MIT，模型另核。
+- [Cognee v1.6.17](https://github.com/topoteretes/cognee/releases/tag/v1.6.17)，`4a799a79a14c1d8ccc609993cd5174ca71bbf3e5`，12月19日01:16（北京），24h：COGX 1.0、默认2048分块、召回图证据与数据库锁／重试修复；Apache-2.0，外部模型另核。
+
+4 项均按 Release 时间落在 24 小时内；同事件的 muse-inference 已并入新闻，不重复计项目。复现条件与许可见[12月19日日报](../daily/2026-12-19.md)。
