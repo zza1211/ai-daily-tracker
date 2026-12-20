@@ -301,3 +301,14 @@
 - [Engram](https://arxiv.org/abs/2611.28356)，v1 2026-11-20、v2 2026-11-24，30天专题补读：试验结果＋理由的分阶段经验记忆，两个广告模型17试达到无记忆32试均值，但每臂仅5会话且反复整合未验；未见代码或许可证。
 
 以上 5 篇近 7 天、1 篇 30 天专题补读；严格 24 小时新提交 0。作者、阅读范围、结果、限制及工件状态见[12月19日日报](../daily/2026-12-19.md)。
+
+## 2026-12-20 首次收录
+
+- [PinPatch](https://arxiv.org/abs/2612.25716)，v1 2026-12-16 01:21:59 UTC，近7天首次收录：冻结 Qwen2.5-7B，用回合成败训练隐藏态探针为失败归因并验证式修补过程库；TextCraft 99/100、ALFWorld 190/200、ScienceWorld 118/200，少调用 LLM，但 ScienceWorld 仍低于探索微调 RFT 的 129；仅四个文本环境，非权重自改。代码 MIT。
+- [Training at the Capability Frontier／Cirrus-Search-35B](https://arxiv.org/abs/2612.28290)，v1 2026-12-17 09:52:55 UTC，近7天首次收录：当前策略指导下一轮多跳搜索题合成＋异步 RL，内部评估 17.5→46.8→69.6→73.1%，live BrowseComp 85.6%；内部集参与提示选择、无独立复测。仓库仅 README／docs／LICENSE（Apache-2.0），模型卡称权重、harness、训练题均为计划发布，HF API 无权重文件。
+- [Closed-Book Thinking](https://arxiv.org/abs/2612.28085)，v1 2026-12-17 07:25:19 UTC，近7天首次收录：先写笔记再隐藏文档 KV，自蒸馏 SFT＋KV 读取惩罚 RL；Qwen3.6-27B thinking 87.7 对 87.3%，0.17× 建模解码时间；成本为 roofline 非墙钟、单训练 seed、隐藏块仍占显存。官方 HTML 404，读 PDF；代码 Apache-2.0，未见训练权重发布。
+- [CertMem](https://arxiv.org/abs/2612.24625)，v1 2026-12-15 15:01:51 UTC，近7天首次收录：长期记忆只返回所有首选修复一致的 certain answers，否则说明不确定；18 设置全部 >80% 准确且 <15% 错答，MEME 错答 4.1–6.8%，依赖 LLM 抽取忠实与自建 FC-PO。代码／数据 MIT。
+- [Test-Time Training for Pretrained LLMs](https://arxiv.org/abs/2612.20740)，v1 2026-12-13 13:12:28 UTC，近7天首次收录：Qwen3-4B／LLaMA-3.1-8B 六种 In-Place TTT 更新规则，RULER 的 128K 推理更新效应全为负（−0.1 至 −2.5 分）；训练收益多是外循环改变基础模型，放大更新可能保持检索却损害旧能力。仅实证分析，未见代码链接。
+- [Correlation Is Not Agreement](https://arxiv.org/abs/2612.26425)，v1 2026-12-16 11:52:18 UTC，近7天首次收录：419 次真机试验配对开环／闭环世界模型评测；Ego-100k 可把三策略排序 τ=1，却有 46% 逐次判定错误并低估成功率 43 点；闭环一致率 47.5–52.3% 低于真机重试 71.4%。单站点／单 judge，未见代码或权重发布。
+
+以上 6 篇均为近 7 天首次收录；严格 24 小时新提交或修订 0，30 天专题补读 0。作者、阅读范围、结果、限制及工件状态见[12月20日日报](../daily/2026-12-20.md)。

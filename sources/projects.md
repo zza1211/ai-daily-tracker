@@ -186,3 +186,11 @@
 - [Cognee v1.6.17](https://github.com/topoteretes/cognee/releases/tag/v1.6.17)，`4a799a79a14c1d8ccc609993cd5174ca71bbf3e5`，12月19日01:16（北京），24h：COGX 1.0、默认2048分块、召回图证据与数据库锁／重试修复；Apache-2.0，外部模型另核。
 
 4 项均按 Release 时间落在 24 小时内；同事件的 muse-inference 已并入新闻，不重复计项目。复现条件与许可见[12月19日日报](../daily/2026-12-19.md)。
+
+## 2026-12-20 新增/近期更新
+
+- [`muse-inference` v0.1.0rc7](https://github.com/meta-models/muse-inference/releases/tag/v0.1.0rc7)，解引用附注 tag 得 `0cad95b10701044ebd21a02d49736fc519d7fbbc`，Release 2026-12-19 16:30:05 UTC（北京 12-20 00:30:05），24h 新增、仍为预发布：Apple silicon／NVIDIA CUDA 的 Glimmer 1.5 图像输入改为可选下载（默认仍纯文本），ROCm 默认含图像、DFlash2、INT4 KV，新增 ROCm 10.0 wheel 并修 rc5 revision；仅计昨日模型主发布后的新版本。代码 Apache-2.0，权重／Usage Policy 另核；需 Python 3.11+，未安装或复测。
+- [QVAC Grid](https://github.com/tetherto/qvac-grid)，新开源项目；[官方博客](https://qvac.tether.io/blog/introducing-qvac-grid) 2026-12-18 13:36:44 UTC（北京 21:36:44），72h 近期补充；核对 main 提交 `07fa5de1d8eb290e5662388744e77b556fde371a`（12-19 07:01:15 UTC，初始提交 da31d70 为 12-17 22:52:34 UTC）。C++ 重写 API／调度器／runner、OpenAI 兼容、推测解码；自报 8×H100 64 并发 7,568 token/s（比 vLLM 0.35.0 +24%、SGLang +39%），8×B300 14,672 token/s；项目方基准、SGLang 版本未明，无独立复测。代码 Apache-2.0，权重上游另计；参考复现需 x86-64 Linux、CUDA 13.0 兼容驱动、Docker／NVIDIA Container Toolkit、自备模型和 8×H100 80GB，首版无机密计算。
+- [NVIDIA Megatron Core 0.21.0](https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0)，tag 即提交 `a2e62566f76887db1677f51ebb4653e9ac3add8d`，页面首发 2026-12-17 18:59:11 UTC（北京 12-18 02:59:11），72h 近期补充（Atom updated 12-19 是页面修改时间，不改变首发归类）：MoonEP、global-batch quantile balancing、NVFP4 NCCL EP、GQA 上 DeepSeek Sparse Attention、KDA 两阶段门、HybridModel 配置、FSDP v2 的 Muon／MXFP8、确定性训练、PD 分离协调器与 ReplaySSM 等；FSDP v2 速度为大集群自报。固定 tag LICENSE 默认 BSD-3-Clause 风格并含第三方 Apache-2.0／MIT／BSD 声明（混合，不是统一 Apache-2.0）；未构建或测速。
+
+版本、复现条件与许可边界见[12月20日日报](../daily/2026-12-20.md)。rc7 的模型权重仍受前一日所述模型卡／Usage Policy 约束，不计作第二次模型主发布。
