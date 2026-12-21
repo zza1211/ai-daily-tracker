@@ -194,3 +194,10 @@
 - [NVIDIA Megatron Core 0.21.0](https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0)，tag 即提交 `a2e62566f76887db1677f51ebb4653e9ac3add8d`，页面首发 2026-12-17 18:59:11 UTC（北京 12-18 02:59:11），72h 近期补充（Atom updated 12-19 是页面修改时间，不改变首发归类）：MoonEP、global-batch quantile balancing、NVFP4 NCCL EP、GQA 上 DeepSeek Sparse Attention、KDA 两阶段门、HybridModel 配置、FSDP v2 的 Muon／MXFP8、确定性训练、PD 分离协调器与 ReplaySSM 等；FSDP v2 速度为大集群自报。固定 tag LICENSE 默认 BSD-3-Clause 风格并含第三方 Apache-2.0／MIT／BSD 声明（混合，不是统一 Apache-2.0）；未构建或测速。
 
 版本、复现条件与许可边界见[12月20日日报](../daily/2026-12-20.md)。rc7 的模型权重仍受前一日所述模型卡／Usage Policy 约束，不计作第二次模型主发布。
+
+## 2026-12-21 新增/近期更新
+
+- [Bun v1.5.0](https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0)，tag 提交 `9749a871ac9f4fec0bc51eea60116890314e5e37`，GitHub Release 2026-12-18 22:02:22 UTC（北京 12-19 06:02:22；[官方博客](https://bun.com/blog/bun-v1.5) 12-18 21:50 UTC），72h 近期补充：全语言 AOT `bun compile` 稳定版，npm 包可一并编译为本地可执行文件。Bun／Anthropic 自报 Claude Code 切到 AOT 后内存、CPU 各降约40%、启动快20%、二进制小22%，但无独立复测，官方表也显示预热后部分编译服务 CPU 时间更高。固定提交 `LICENSE.md` 为 Bun MIT 加静态链接 JavaScriptCore LGPL-2 等第三方条款的混合声明；无自有模型权重，模型／服务另行许可。本轮未安装、编译或复测。
+- [antirez/ds4／DwarfStar](https://github.com/antirez/ds4)，固定 main HEAD `dd23541a2df726dae82fbba1cbb4fb233a6e5f02`，commit feed 2026-12-19 11:08:44 UTC（北京19:08:44）；主要新增 Mistral 5 支持的 `0e90d0e0f6791f176188288471748fecf7ec2eba`／优化 `e87db232…` 为 12-18 13:03:33 UTC，均72h近期补充、无 release tag：C 本地推理引擎为 Mistral 5 Nano／Flash 加 Metal／CUDA／ROCm 文本与视觉、校准专家量化、Tekken与tool calls，HEAD 修无效图像 embedding／logits 防止 `<unk>` 死循环及 GPU block／decode graph 问题。固定 HEAD LICENSE 为 MIT（保留 ggml、DeepSeek 版权声明）；模型权重／GGUF 按上游许可另计，MIT不覆盖。README 标 beta，需 64–96GB Apple Silicon／DGX Spark／CUDA／Strix Halo 等并仅用项目提供的匹配 GGUF，具体 `make` 与 `./download_model.sh mistral5`；作者自报性能，未下载模型、安装或运行。
+
+两项均按原始提交／公告在 72 小时窗口，24 小时新增0。项目版本、复现条件与许可边界见[12月21日日报](../daily/2026-12-21.md)。例行 nightly／CI 与 OpenClaw 稳定版累积、OpenCode 外围改动均不另计；google-research/harness2 不重复计昨日 Recurva。

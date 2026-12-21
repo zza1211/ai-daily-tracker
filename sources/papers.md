@@ -312,3 +312,14 @@
 - [Correlation Is Not Agreement](https://arxiv.org/abs/2612.26425)，v1 2026-12-16 11:52:18 UTC，近7天首次收录：419 次真机试验配对开环／闭环世界模型评测；Ego-100k 可把三策略排序 τ=1，却有 46% 逐次判定错误并低估成功率 43 点；闭环一致率 47.5–52.3% 低于真机重试 71.4%。单站点／单 judge，未见代码或权重发布。
 
 以上 6 篇均为近 7 天首次收录；严格 24 小时新提交或修订 0，30 天专题补读 0。作者、阅读范围、结果、限制及工件状态见[12月20日日报](../daily/2026-12-20.md)。
+
+## 2026-12-21 首次收录
+
+- [DuetHarness: Bidirectional Policy–Harness Co-Optimization for LLM Agents](https://arxiv.org/abs/2612.30014)，v1 2026-12-18 04:21:03 UTC，近7天首次收录：冻结策略训练 harness 编辑者 GRPO、再冻结编辑者用 GRPO 训练策略，交替 10 轮；可执行 hook 补丁、证据批与任务不相交迁移批、官方 held-out 测试。WebShop 成功 22.2→45.8%，ALFWorld 41.8／47.9→94.8／90.7%，DBBench 59.0→66.0%；单 9B 骨干、无多 seed，代码根 LICENSE 未见，HF 模型卡另标 Apache-2.0，属代码/工具演化＋权重更新而非机制无界自改。
+- [EvoGraph: History-Aware and Scope-Constrained Skill Evolution for Coding Agents](https://arxiv.org/abs/2612.28888)，v1 2026-12-17 15:13:11 UTC，近7天首次收录（comments 称 ICLR 2027 录用）：用版本/修订/派生/合并边的 EHG 保存技能历史，按通用＋当前仓库作用域检索和修改，冻结模型、在线积累外部技能。四骨干八项解出率均最高，Qwen3.6-27B SWE-bench Verified／Pro 71.2／52.26%；污染调用变体 341/407→完整版 17/441，但官方题顺序用于后续技能更新，未报多 seed；Apache-2.0。
+- [Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints](https://arxiv.org/abs/2612.29871)，v1 2026-12-18 01:54:19 UTC，近7天首次收录（comments 称 ICLR 2027 录用）：五道数学题共享一个回答 token 预算，只以答题正确数训练 PPO／GRPO；GSM8K-Quiz PPO 72.07±1.34%、458.5±19.4 token/组，比单题 PPO 少约49% token且高1.53点；Math-Quiz 59.27±1.60%、916.4±41.7，token少约29%。仅数学1.5B–3B、只计生成 token 非墙钟；论文所写 quiz-rl 仓库本次 404，代码/许可证未核。
+- [EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing](https://arxiv.org/abs/2612.28909)，v1 2026-12-17 15:23:17 UTC，近7天首次收录：下游 READ loss 二阶训练上下文–记忆能量头，推理只更新 memory 状态、冻结模型权重。dense MQAR 的 N=64 默认变体 token acc 73.6±7.3%、EM 0%，低于 GradMem 99.3±0.1%／66.5±4.7%；训练采样写入步数/学习率后 97.2±0.4%／18.6±4.4%，仍落后重建 EM。只测小模型、合成 MQAR、≤128 token，作者承认不保证 Write 收敛或每步降低 READ；实验分支 MIT。
+- [LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models](https://arxiv.org/abs/2612.28941)，v1 2026-12-17 15:34:41 UTC，近7天首次收录：649 个真实互动＋两种机器人仿真，1,947 实例、53 类任务、3 种动作接口；门控检查可观测与交互物理，再评物品清点/外观/空间关系。15 个视频世界模型最高 Memory Score 54.79（Seedance 2.0 与 2.5 约54.8），人类 Elo 榜首为 Seedance 2.5；与人类 Elo 相关0.92，但 LPIPS/MS-SSIM 会错排；闭源模型、单主裁判、人评375判断。代码 Apache-2.0、数据集 CC BY 4.0，公开150个dev真值，余1797 withheld。
+- [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](https://arxiv.org/abs/2612.29183)，v1 2026-12-17 17:18:16 UTC，近7天首次收录（comments 称 ICLR 2027 录用）：40 个来自论文的可执行地球科学数据生产任务、7主题、11模型17配置；以专家参考与独立验证累计评分。Base 1,000 结果中交付86.0%、科学一致59.2%、专家参考级15.0%、独立验证超过专家仅0.7%；181零分中140为交付失败。仅既定任务的数据生产，不是自主假设发现；可能见过来源论文。全量数据/评测脚本称录用后发布，当前只见匿名七例样例，未见许可证。
+
+以上 6 篇均为 v1 且 `updated=published`，按近 7 天首次收录计数；严格 24 小时新提交或修订 0，30 天专题补读 0。作者、阅读范围、方法、结果、限制及工件状态见[2026-12-21 日报](../daily/2026-12-21.md)。
