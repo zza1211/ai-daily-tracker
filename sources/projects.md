@@ -201,3 +201,10 @@
 - [antirez/ds4／DwarfStar](https://github.com/antirez/ds4)，固定 main HEAD `dd23541a2df726dae82fbba1cbb4fb233a6e5f02`，commit feed 2026-12-19 11:08:44 UTC（北京19:08:44）；主要新增 Mistral 5 支持的 `0e90d0e0f6791f176188288471748fecf7ec2eba`／优化 `e87db232…` 为 12-18 13:03:33 UTC，均72h近期补充、无 release tag：C 本地推理引擎为 Mistral 5 Nano／Flash 加 Metal／CUDA／ROCm 文本与视觉、校准专家量化、Tekken与tool calls，HEAD 修无效图像 embedding／logits 防止 `<unk>` 死循环及 GPU block／decode graph 问题。固定 HEAD LICENSE 为 MIT（保留 ggml、DeepSeek 版权声明）；模型权重／GGUF 按上游许可另计，MIT不覆盖。README 标 beta，需 64–96GB Apple Silicon／DGX Spark／CUDA／Strix Halo 等并仅用项目提供的匹配 GGUF，具体 `make` 与 `./download_model.sh mistral5`；作者自报性能，未下载模型、安装或运行。
 
 两项均按原始提交／公告在 72 小时窗口，24 小时新增0。项目版本、复现条件与许可边界见[12月21日日报](../daily/2026-12-21.md)。例行 nightly／CI 与 OpenClaw 稳定版累积、OpenCode 外围改动均不另计；google-research/harness2 不重复计昨日 Recurva。
+
+## 2026-12-22 新增／近期更新
+
+- [llama.cpp b13589](https://github.com/ggml-org/llama.cpp/releases/tag/b13589)，`8fc9d4a`，12-22 01:07 UTC；WebGPU将兼容适配器暴露成独立设备，24h新增；固定提交MIT，模型权重另计，未编译复测。
+- [Hermes Agent v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8)，`a6a705983d77`；正文日期12-19、GitHub发布12-20 08:07 UTC，72h补充；共享项目、错峰调度、webhook排队、hooks唤醒；MIT附第三方OAuth凭证不授权说明，模型另计；发布豁免多个Linux E2E失败，未安装复测。canary不另计。
+
+复现条件、许可证原文与证据边界见[12月22日日报](../daily/2026-12-22.md)。
