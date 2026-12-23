@@ -208,3 +208,7 @@
 - [Hermes Agent v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8)，`a6a705983d77`；正文日期12-19、GitHub发布12-20 08:07 UTC，72h补充；共享项目、错峰调度、webhook排队、hooks唤醒；MIT附第三方OAuth凭证不授权说明，模型另计；发布豁免多个Linux E2E失败，未安装复测。canary不另计。
 
 复现条件、许可证原文与证据边界见[12月22日日报](../daily/2026-12-22.md)。
+
+## 2026-12-23 更新
+
+- llama.cpp b13638 / `cbe12fc`，12-22 21:04 UTC，24h新增；OUT_PROD深度混合及CUDA/SYCL单列转置维度修复，固定LICENSE为MIT，模型另计；未编译复测。详见[日报](../daily/2026-12-23.md)。
