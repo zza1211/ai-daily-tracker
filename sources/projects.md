@@ -212,3 +212,7 @@
 ## 2026-12-23 更新
 
 - llama.cpp b13638 / `cbe12fc`，12-22 21:04 UTC，24h新增；OUT_PROD深度混合及CUDA/SYCL单列转置维度修复，固定LICENSE为MIT，模型另计；未编译复测。详见[日报](../daily/2026-12-23.md)。
+
+## 2026-12-24 更新
+
+- [llama.cpp b13678](https://github.com/ggml-org/llama.cpp/commit/8fc6620)，12-23 23:47 UTC，8fc6620；OpenCL PAD_REFLECT_1D实际支持及测试；固定LICENSE MIT，模型权重另行许可。未编译复现，详见[日报](../daily/2026-12-24.md)。
