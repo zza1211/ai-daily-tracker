@@ -216,3 +216,7 @@
 ## 2026-12-24 更新
 
 - [llama.cpp b13678](https://github.com/ggml-org/llama.cpp/commit/8fc6620)，12-23 23:47 UTC，8fc6620；OpenCL PAD_REFLECT_1D实际支持及测试；固定LICENSE MIT，模型权重另行许可。未编译复现，详见[日报](../daily/2026-12-24.md)。
+
+## 2026-12-25
+
+- llama.cpp b13708 / 237d04487aef89b40e1b564bda5843308ac71b48，12-25 00:45 UTC；Xe2 F16 KV及Q8_0重分块，默认关闭开关；固定代码MIT，权重另许可。见[日报](../daily/2026-12-25.md)。未硬件复现。
